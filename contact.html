@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilith Cloths - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <span>Dilith</span>Cloths
+            </a>
+            <nav>
+                <a href="index.html">Store</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Collection</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container" style="max-width: 600px; padding-top: 50px;">
+        <h2 class="section-title">Get in Touch</h2>
+        <p style="text-align: center; color: #777; margin-bottom: 30px;">Have questions about our collection or your
+            order? We're here to help.</p>
+
+        <form style="max-width: 100%; margin: 0 auto; box-shadow: 0 10px 40px rgba(0,0,0,0.08);">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Name" required>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+            </div>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Subject">
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+
+            <button type="submit" style="width: 100%;">Send Message</button>
+        </form>
+
+        <div style="text-align: center; margin-top: 40px; color: #666; font-size: 0.9rem;">
+            <p>📍 No. 123, Fashion Street, Colombo 03, Sri Lanka</p>
+            <p>📞 +94 71 123 4567 &nbsp; | &nbsp; ✉ hello@dilithcloths.com</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Dilith Cloths. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.textContent;
+
+            btn.textContent = 'Sending...';
+            btn.style.opacity = '0.7';
+
+            setTimeout(() => {
+                alert('Thank you! Your message has been sent.');
+                e.target.reset();
+                btn.textContent = originalText;
+                btn.style.opacity = '1';
+            }, 1500);
+        });
+    </script>
+
+</body>
+
+</html>

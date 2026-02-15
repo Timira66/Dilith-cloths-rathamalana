@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilith Cloths - Premium Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <span>Dilith</span>Cloths
+            </a>
+            <nav>
+                <a href="index.html" class="active">Store</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <div class="cart-icon" id="cart-icon">
+                    🛒
+                    <span class="cart-count">0</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- Items added via JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span>LKR 0</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <section class="hero">
+            <h1>New Arrivals</h1>
+            <p>Discover the latest trends in fashion. Premium quality, exclusive designs.</p>
+        </section>
+
+        <section class="products-grid" id="products-grid">
+            <!-- Products will be loaded here dynamically by script.js -->
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Dilith Cloths. Designed for Excellence.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/products.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
